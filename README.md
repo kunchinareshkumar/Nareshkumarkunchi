@@ -122,29 +122,6 @@ fun_fact : "I find bugs before they find users 🐛"
 
 ---
 
-## 📊 `// github_stats`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=nareshkumarkunchi&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&icon_color=00d4aa&text_color=c9d1d9&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nareshkumarkunchi&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00d4aa&text_color=c9d1d9" />
-
-</div>
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=nareshkumarkunchi&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=00d4aa&ring=00d4aa&fire=f0883e&currStreakLabel=00d4aa&sideLabels=8b949e&dates=8b949e)](https://git.io/streak-stats)
-
-</div>
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=nareshkumarkunchi&bg_color=0d1117&color=00d4aa&line=00d4aa&point=ffffff&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
 ## 🎓 `// certifications`
 
 ![Playwright](https://img.shields.io/badge/✅_Playwright_with_JavaScript-00d4aa?style=flat-square&labelColor=0d1117)

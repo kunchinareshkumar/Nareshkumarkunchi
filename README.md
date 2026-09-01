@@ -121,7 +121,7 @@ Jan 2024 – Present · Remote
 </tr>
 </table>
 
-### Just Dial Limite
+### JustDial Limited
 ** Software Test Engineer**
  May 2019 – July 2020 · Bengaluru
 
@@ -131,7 +131,8 @@ Jan 2024 – Present · Remote
 </td>
 </td>
 <td width="50%" valign="top">
-
+</tr>
+</table>
 ---
 
 ## 🎓 `// certifications`

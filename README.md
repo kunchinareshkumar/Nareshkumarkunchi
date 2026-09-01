@@ -44,14 +44,12 @@ fun_fact : "I find bugs before they find users 🐛"
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0d1117)
 ![Python](https://img.shields.io/badge/Python-3572A5?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0d1117)
 
 **CI/CD & DevOps**
 
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white&labelColor=0d1117)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white&labelColor=0d1117)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=0d1117)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white&labelColor=0d1117)
 
 **Product & Analytics**
 
@@ -69,7 +67,7 @@ fun_fact : "I find bugs before they find users 🐛"
 
 ### 🏢 AKESO
 **Product-Focused QA Engineer**
-📅 Jan 2024 – Present · Remote
+Jan 2024 – Present · Remote
 
 > Eye-Tracking SDK · SLM Cloud Portal · Admin Calibration App · DrEye Platform
 
@@ -82,7 +80,7 @@ fun_fact : "I find bugs before they find users 🐛"
 
 ### 🏢 CareDx
 **Senior Software QA Engineer**
-📅 Sep 2022 – Dec 2023 · US Remote
+ Sep 2022 – Dec 2023 · US Remote
 
 > Digital Healthcare Logistics Platform
 
@@ -97,7 +95,7 @@ fun_fact : "I find bugs before they find users 🐛"
 
 ### 🏢 Mason (Mode Magic)
 **Senior Product Test Engineer**
-📅 Jun 2022 – Jan 2023 · Bengaluru
+ Jun 2022 – Jan 2023 · Bengaluru
 
 > No-Code Commerce Automation
 
@@ -109,7 +107,7 @@ fun_fact : "I find bugs before they find users 🐛"
 
 ### 🏢 yellow.ai
 **SQA Engineer → Senior SQA Engineer**
-📅 Sep 2020 – Jun 2022 · Bengaluru
+ Sep 2020 – Jun 2022 · Bengaluru
 
 > Enterprise AI/ML SaaS Platform
 
@@ -117,6 +115,21 @@ fun_fact : "I find bugs before they find users 🐛"
 - E2E testing across web & mobile viewports
 
 </td>
+
+### Just Dial Limite
+** Software Test Engineer**
+ May 2019 – July 2020 · Bengaluru
+
+> Justdial, India’s No.1 Local Search Engine has much more to offer than what meets the eye. With more than 25 verticals on the website, the organization that was established in 1996 as a phone based local directory, today caters to offer services which include Bills & Recharge, Book A Table, Book A Cab, Book Movie Tickets, Deals & Offers, Flight Tickets, JD Events, Order Groceries, Order Food, Order Flowers and many more. 
+
+- Manual Testing and API Testing for Web and Mobile Applications
+
+</td>
+<td width="50%" valign="top">
+
+
+
+
 </tr>
 </table>
 

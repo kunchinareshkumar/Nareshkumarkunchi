@@ -118,11 +118,19 @@ Jan 2024 – Present · Remote
 </td>
 <td width="50%" valign="top">
 
-
-
-
 </tr>
 </table>
+
+### Just Dial Limite
+** Software Test Engineer**
+ May 2019 – July 2020 · Bengaluru
+
+> Justdial, India’s No.1 Local Search Engine has much more to offer than what meets the eye. With more than 25 verticals on the website, the organization that was established in 1996 as a phone based local directory, today caters to offer services which include Bills & Recharge, Book A Table, Book A Cab, Book Movie Tickets, Deals & Offers, Flight Tickets, JD Events, Order Groceries, Order Food, Order Flowers and many more. 
+
+- Manual Testing and API Testing for Web and Mobile Applications
+</td>
+</td>
+<td width="50%" valign="top">
 
 ---
 
